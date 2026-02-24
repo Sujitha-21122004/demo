@@ -23,4 +23,8 @@ public String storeob(List<Gst>g) {
 public List<Gst>getall(){
 	return gr.getall();
 }
+public Gst getone(int a) {
+	Gst g=gr.findById(a).get();
+	return g;
+}
 }

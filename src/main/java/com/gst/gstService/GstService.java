@@ -21,4 +21,7 @@ public String storeob(List<Gst>g) {
 public List<Gst>getall(){
 	return gd.getall();
 }
+public Gst getone(int a) {
+	return gd.getone(a);
+}
 }
